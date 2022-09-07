@@ -1,4 +1,4 @@
-Дочерний класс класса [Firearm](https://github.com/Ninellie/2d_game_prototype/wiki/Firearm), который является дочерним классом класса Weapon.
+[Firearm](https://github.com/Ninellie/2d_game_prototype/wiki/Firearm)
 
 Особенность револьвера
 * Магазин равен 6 патронами и его размер не может быть изменён
